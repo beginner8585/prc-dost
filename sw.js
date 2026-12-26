@@ -1,5 +1,5 @@
 /* PRC Dost iOS PWA service worker — offline cache */
-const CACHE = 'prc-dost-ios-v1';
+const CACHE = 'prc-dost-ios-v2';
 const CORE = [
   './',
   './index.html',
